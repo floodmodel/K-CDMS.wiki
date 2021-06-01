@@ -3,4 +3,4 @@
 
 ## 인벤토리 Data 제공 (행정구역단위)
 
-* [서울](https://github.com/floodmodel/K-CDMS/wiki/InventoryData_Seoul)
+* [경기도](https://github.com/floodmodel/K-CDMS/wiki/InventoryData_경기도)
