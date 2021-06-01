@@ -3,4 +3,4 @@
 
 ## 인벤토리 Data 제공 (행정구역단위)
 
-![](https://github.com/floodmodel/KCDMS/blob/main/image1.png)
+[InventoryData_Seoul](https://github.com/floodmodel/K-CDMS/wiki/InventoryData_Seoul)
