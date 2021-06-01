@@ -1,1 +1,0 @@
-[InventoryData_Seoul](https://github.com/floodmodel/K-CDMS/wiki/InventoryData_Seoul)
