@@ -9,7 +9,7 @@
   </tr>
    <tr><td align="center"><B>1</B></td>
        <td align="center"><B>서울특별시</B></td>
-       <td align="center"><B><a href="http://file.hermesys.co.kr/multidimriver/data/kcdms_inventory/11/inv_building_2018.zip">다운로드</a></B>
+       <td align="center"><B><a href="http://file.hermesys.co.kr/multidimriver/data/kcdms_inventory/11/inv_building_2018.zip" download>다운로드</a></B>
        <td align="center"><B><a href="http://file.hermesys.co.kr/multidimriver/data/kcdms_inventory/11/inv_population_2018.zip">다운로드</a></B> 
        </td>
        <td align="center"><B><a href="http://file.hermesys.co.kr/multidimriver/data/kcdms_inventory/11/inv_agriculture_2018.zip">다운로드</a></B> 
