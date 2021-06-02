@@ -22,5 +22,5 @@
       </td>
       <td align="center"><B><a href="http://file.hermesys.co.kr/multidimriver/data/kcdms_inventory/42/inv_agriculture_2018.zip" download>외부 다운로드</a></B> 
       </td>
-      <td align="center"><B><a https://github.com/floodmodel/K-CDMS/blob/main/42_inv_vehicle_2018.zip" download>github다운로드</a></B></td>
+      <td align="center"><B><a href="https://github.com/floodmodel/K-CDMS/blob/main/42_inv_vehicle_2018.zip" download>github다운로드</a></B></td>
 </table>
