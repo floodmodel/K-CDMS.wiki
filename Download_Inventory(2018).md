@@ -11,11 +11,9 @@
   </tr>
    <tr><td align="center"><B>1</B></td>
        <td align="center"><B>서울특별시</B></td>
-       <td align="center"><B>다운로드</B>
-       <td align="center"><B><a href="https://github.com/floodmodel/K-CDMS/blob/main/inv_population_2018.zip" download>다운로드</a></B> 
-       </td>
-       <td align="center"><B>다운로드</B> 
-       </td>
+       <td align="center"><B>다운로드</B></td>
+       <td align="center"><B>다운로드</B></td>
+       <td align="center"><B>다운로드</B></td>
        <td align="center"><B><a href="https://github.com/floodmodel/K-CDMS/blob/main/inv_vehicle_2018.zip" download>다운로드</a></B></td></tr>
 <tr><td align="center"><B>2 </B></td>
     <td align="center"><B>강원도</B></td>
