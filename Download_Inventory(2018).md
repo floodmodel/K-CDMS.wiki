@@ -1,5 +1,5 @@
 # 2018년 인벤토리
-[다운로드](http://file.hermesys.co.kr/multidimriver/data/kcdms_inventory/11/inv_building_2018.zip)
+
 <table border="1">
   <tr>
     <td align="center"><B>순서</B></td>
