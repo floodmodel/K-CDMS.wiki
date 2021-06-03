@@ -19,7 +19,7 @@
     <td align="center"><B>강원도</B></td>
      <td align="center"><B><a href="http://file.hermesys.co.kr/multidimriver/data/kcdms_inventory/42/inv_building_2018.zip" download>외부 다운로드</a></B>
       <td align="center"><B><a href="https://github.com/floodmodel/K-CDMS/blob/main/42_inv_population_2018.zip" download>github다운로드</a>
-<a href="https://lens2017.blob.core.windows.net/multidim/inventory/42/inv_population_2018.zip>https test </a>
+<a href=https://lens2017.blob.core.windows.net/multidim/inventory/42/inv_population_2018.zip>https test </a>
 
 </B> 
       </td>
