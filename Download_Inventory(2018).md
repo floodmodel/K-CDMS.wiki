@@ -14,7 +14,7 @@
     <td align="center"><B>서울특별시</B></td>
     <td align="center"><B><a href=https://lens2017.blob.core.windows.net/multidim/inventory/11/inv_building_2018.zip>Download</a></B></td>
     <td align="center"><B><a href=https://lens2017.blob.core.windows.net/multidim/inventory/11/inv_population_2018.zip>Download</a></B></td>
-    <td align="center"><B><a href=https://lens2017.blob.core.windows.net/multidim/inventory/11/inv_agriculture_2018.zip>Download</a></B>/td>
+    <td align="center"><B><a href=https://lens2017.blob.core.windows.net/multidim/inventory/11/inv_agriculture_2018.zip>Download</a></B></td>
     <td align="center"><B><a href=https://lens2017.blob.core.windows.net/multidim/inventory/11/inv_vehicle_2018.zip>Download</a></B></td>
 </tr>
 <tr>
@@ -22,7 +22,7 @@
     <td align="center"><B>강원도</B></td>
     <td align="center"><B><a href=https://lens2017.blob.core.windows.net/multidim/inventory/42/inv_building_2018.zip>Download</a></B></td>
     <td align="center"><B><a href=https://lens2017.blob.core.windows.net/multidim/inventory/42/inv_population_2018.zip>Download</a></B></td>
-    <td align="center"><B><a href=https://lens2017.blob.core.windows.net/multidim/inventory/42/inv_agriculture_2018.zip>Download</a></B>/td>
+    <td align="center"><B><a href=https://lens2017.blob.core.windows.net/multidim/inventory/42/inv_agriculture_2018.zip>Download</a></B></td>
     <td align="center"><B><a href=https://lens2017.blob.core.windows.net/multidim/inventory/42/inv_vehicle_2018.zip>Download</a></B></td>
 </tr>
 </table>
