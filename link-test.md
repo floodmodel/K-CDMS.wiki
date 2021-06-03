@@ -8,4 +8,4 @@ markdown: kramdown
 
 [link](https://portal.azure.com/){:target="_blank"}<br>
 
-[go](https://portal.azure.com/){:target="_blank" rel="noopener"}
+[go](http://file.hermesys.co.kr/multidimriver/){:target="_blank" rel="noopener"}
