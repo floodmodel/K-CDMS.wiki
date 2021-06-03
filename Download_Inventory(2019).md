@@ -1,3 +1,5 @@
+markdown: kramdown
+
 # 2019년 인벤토리
 
 
@@ -9,3 +11,5 @@ p1. 침수지수. 토지피복(세분류data에 중분류속성 포함) data 가
 <a href="https://portal.azure.com/" target="_blank">example1</a><br>
 
 [link](https://portal.azure.com/){:target="_blank"}<br>
+
+[go](https://portal.azure.com/){:target="_blank" rel="noopener"}
