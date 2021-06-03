@@ -1,12 +1,10 @@
 markdown: kramdown
 
-# 2019년 인벤토리
+#test
 
+** (새창으로 띄우려면 ctrl click)
 
-test
-
-
-<a href="https://portal.azure.com/" target="_blank">example1</a><br>
+<a href="https://portal.azure.com/" target="_blank">example 1 </a><br>
 
 [link](https://portal.azure.com/){:target="_blank"}<br>
 
