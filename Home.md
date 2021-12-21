@@ -8,7 +8,7 @@
   3. 매뉴얼, Tutorial 및 참고 자료
 
 > 감사의 글  
-  * 본 사이트는 ?? 과제에 의한 지원으로 구축되었습니다.
+  * 본 사이트는 국토교통부/국토교통과학기술진흥원의 지원으로 구축되었습니다.
 ## ![](https://github.com/floodmodel/KCDMS/blob/main/ICON.png) 위험도 분석 방법 (Risk Analysis Methods)
  * Caribbean handbook on Risk Information Management (the World Bank Group, 2015)에서는 위험도 평가 방법을 정량적 접근법(Quantitative approaches)과 정성적 접근법(Qualitative approaches)으로 구분하여 제시하고 있다.
  * K-FRM은 정량적 위험도 평가(Quantitative Risk Assessment)를 구현하기 위한 툴이다.
