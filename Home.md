@@ -1,7 +1,8 @@
-## ![](https://github.com/floodmodel/K-CDMS/blob/main/image/ICON.png) K-CDMS(Comprehensive Database Management System)
- * K-FRM (Korean Flood Risk Model) 의 사용자들에게 일정한 규칙을 갖고 구축된 인벤토리 데이터(Inventory Data)를 제공할 목적으로 개발된 통합데이터관리시스템이다.
- + 인벤토리 DB, Parameter, 원단위를 관리서버에서 지원함으로써 사용자 편의, 분석 정확도 및 일관성을 유지한다.
-![k_cdms](https://github.com/floodmodel/K-CDMS/blob/main/image/1.png)
+## K-CDMS 소개
+* K-CDMS(Comprehensive Data Management System)은 K-FRM (Korean Flood Risk Model)의 사용자들에게 일정한 규칙을 갖고 구축된 인벤토리 데이터(Inventory Data)를 제공할 목적으로 개발된 통합데이터관리시스템이다.
+* 인벤토리 DB, Parameter, 원단위를 관리서버에서 지원함으로써 사용자 편의, 분석 정확도 및 일관성을 유지한다.
+![](https://github.com/floodmodel/K-CDMS/blob/main/image/1.png)
+
 > 주요 구성
   1. K-FRM 을 구동하기 위해 필요한 인벤토리 DB 제공
   2. K-FRM 설명 및 S/W (QGIS Plugin ) 제공
