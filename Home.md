@@ -4,7 +4,7 @@
 ![](https://github.com/floodmodel/K-CDMS/blob/main/image/1.png)
 
 > 주요 구성
-  1. [**K-FRM**](https://github.com/floodmodel/K-FRM)을 구동하기 위해 필요한 인벤토리 DB 제공
+  1. [**K-FRM**](https://github.com/floodmodel/K-FRM)을 구동하기 위해 필요한 [**인벤토리 DB**](https://github.com/floodmodel/K-CDMS/wiki/Data-Download) 제공
   2. [**K-FRM 설명**](https://github.com/floodmodel/K-FRM/wiki) 및 [**S/W(QGIS plug-in)**](https://github.com/floodmodel/K-FRM/tree/main/k-frm) 다운로드 링크
   3. 매뉴얼, Tutorial 및 참고 자료 링크
 
