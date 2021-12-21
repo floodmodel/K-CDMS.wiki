@@ -17,3 +17,4 @@
 ![Quantitative approaches](https://github.com/floodmodel/K-CDMS/blob/main/image/2.png)
 ## ![](https://github.com/floodmodel/KCDMS/blob/main/ICON.png) Qualitative approaches
 ![Qualitative approaches](https://github.com/floodmodel/K-CDMS/blob/main/image/3.png)
+*Source: Caribbean handbook on Risk Information Management (The World Bank Group, 2015)
