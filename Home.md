@@ -6,9 +6,10 @@
 ![](https://github.com/floodmodel/K-CDMS/blob/main/image/K-CDMS1.PNG)
 
 > 주요 구성
-  1. [**K-FRM**](https://github.com/floodmodel/K-FRM)을 구동하기 위해 필요한 [**인벤토리 DB**](https://github.com/floodmodel/K-CDMS/wiki/Data-Download) 제공
-  2. [**K-FRM 설명**](https://github.com/floodmodel/K-FRM/wiki) 및 [**S/W(QGIS plug-in)**](https://github.com/floodmodel/K-FRM/tree/main/k-frm) 다운로드 링크
-  3. 매뉴얼, Tutorial 및 참고 자료 링크
+  1. K-CDMS 소개
+  2. [**K-FRM**](https://github.com/floodmodel/K-FRM)을 구동하기 위해 필요한 [**인벤토리 DB**](https://github.com/floodmodel/K-CDMS/wiki/Data-Download) 제공
+  3. [**K-FRM 설명**](https://github.com/floodmodel/K-FRM/wiki) 및 [**S/W(QGIS plug-in)**](https://github.com/floodmodel/K-FRM/tree/main/k-frm) 다운로드 링크
+  4. 매뉴얼, Tutorial 및 참고 자료 링크
 
 ## K-FRM 매개변수(Parameter)
 * K-FRM에서 피해액 계산을 위해 사용되는 [**손상함수 및 부가적인 정보**](https://github.com/floodmodel/K-CDMS/tree/main/Damage%20function)들에 대한 자료(.CSV)를 제공하고 있다.
