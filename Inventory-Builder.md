@@ -1,8 +1,9 @@
 ## Inventory DB 구축용 Toolkits 개요
 * 개발 목적 : 정부기관에서 제공하는 Raw Data를 K-FRM에서 사용 가능한 형태로 정리한 인벤토리 DB를 매년 전국 단위로 구축 및 갱신 작업에 활용하기 위해 개발되었다.
 * 기능 : 건물 / 차량 / 농업 / 인구 인벤토리 DB 구축
-* QGIS3.10 plug-in 형태로 개발되었다.
+* QGIS3.10 plug-in 형태로 개발되었다. 
 * 개발된 툴킷을 이용하여 전국 2018년, 2019년 기준 인벤토리 DB를 구축하여 제공 중이다.
+
 * 건물 인벤토리
 ![](https://github.com/floodmodel/K-FRM/blob/main/image/Inventory_builder1.PNG)
 * 차량 인벤토리
@@ -16,6 +17,8 @@
 ## 다운로드
 * QGIS plug-in : Inventory Tool <br/>
 * 인벤토리 Builder 프로그램은 다음 폴더에서 다운로드 받을 수 있다.(최신 날짜의 zip 사용)
+  https://github.com/floodmodel/K-FRM/tree/main/build_inventory 에서 다운로드
+* 인벤토리 Builder 프로그램에 대한 매뉴얼도 다음 폴더에서 다운로드 받을 수 있다.
   https://github.com/floodmodel/K-FRM/tree/main/build_inventory 에서 다운로드
 
  
