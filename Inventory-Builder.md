@@ -18,6 +18,8 @@
 * QGIS plug-in : Inventory Tool <br/>
 * 인벤토리 Builder 프로그램은 다음 폴더에서 다운로드 받을 수 있다.(최신 날짜의 zip 사용) <br/>
   https://github.com/floodmodel/K-FRM/tree/main/build_inventory 에서 다운로드
+
+## 매뉴얼
 * 인벤토리 Builder 프로그램에 대한 매뉴얼도 다음 폴더에서 다운로드 받을 수 있다. <br/>
   https://github.com/floodmodel/K-FRM/tree/main/build_inventory 에서 다운로드
 
