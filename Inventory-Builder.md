@@ -20,8 +20,7 @@
   https://github.com/floodmodel/K-FRM/tree/main/build_inventory 에서 다운로드
 
 ## 매뉴얼
-* 인벤토리 Builder 프로그램에 대한 매뉴얼도 다음 폴더에서 다운로드 받을 수 있다. <br/>
-  https://github.com/floodmodel/K-FRM/tree/main/build_inventory 에서 다운로드
+* 인벤토리 Builder 프로그램에 대한 [**매뉴얼**](https://github.com/floodmodel/K-FRM/blob/main/build_inventory/%EC%9D%B8%EB%B2%A4%ED%86%A0%EB%A6%AC_Builder%EB%A7%A4%EB%89%B4%EC%96%BC_20210830.pdf)도 위 폴더에서 다운로드 받을 수 있다. <br/>
 
  
 
