@@ -11,7 +11,7 @@
   3. [**K-FRM 설명**](https://github.com/floodmodel/K-FRM/wiki) 및 [**S/W(QGIS plug-in)**](https://github.com/floodmodel/K-FRM/tree/main/k-frm) 다운로드 링크
   4. 매뉴얼, Tutorial 및 참고 자료 링크
 
-## Inventory 메타정보
+## 인벤토리 DB 메타정보
 * K-FRM에서 사용되는 Inventory DB 구축을 위해 사용된 자료의 메타정보는 다음과 같다.
 * 온라인 수집 링크 : [**도로명주소 전자지도**](https://www.juso.go.kr/addrlink/addressBuildDevNew.do?menu=mainJusoLayer), [**건축데이터 민간개방시스템**](https://open.eais.go.kr/main/main.do), [**통계지리정보서비스**](https://sgis.kostat.go.kr/view/index), [**공공테이터포털 팜맵**](https://www.data.go.kr/data/15062415/fileData.do)  
 ![](https://github.com/floodmodel/K-CDMS/blob/main/image/K-FRM_figure8.PNG)
