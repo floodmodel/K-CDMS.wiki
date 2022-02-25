@@ -11,6 +11,8 @@
   3. [**K-FRM 설명**](https://github.com/floodmodel/K-FRM/wiki) 및 [**S/W(QGIS plug-in)**](https://github.com/floodmodel/K-FRM/tree/main/k-frm) 다운로드 링크
   4. 매뉴얼, Tutorial 및 참고 자료 링크
 
+## K-CDMS 메타정보
+
 ## K-FRM 매개변수(Parameter)
 * K-FRM에서 피해액 계산을 위해 사용되는 [**손상함수 및 부가적인 정보**](https://github.com/floodmodel/K-CDMS/tree/main/Damage%20function)들에 대한 자료(.CSV)를 제공하고 있다.
 
