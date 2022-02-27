@@ -13,7 +13,14 @@
 
 ## 인벤토리 DB 메타정보
 * K-FRM에서 사용되는 Inventory DB 구축을 위해 사용된 자료의 메타정보는 다음과 같다.
-* 온라인 수집 링크 : [**도로명주소 전자지도**](https://www.juso.go.kr/addrlink/addressBuildDevNew.do?menu=mainJusoLayer), [**건축데이터 민간개방시스템**](https://open.eais.go.kr/main/main.do), [**통계지리정보서비스**](https://sgis.kostat.go.kr/view/index), [**공공테이터포털 팜맵**](https://www.data.go.kr/data/15062415/fileData.do)  
+* 온라인 수집 링크 : [**도로명주소 전자지도**](https://www.juso.go.kr/addrlink/addressBuildDevNew.do?menu=mainJusoLayer), [**건축데이터 민간개방시스템**](https://open.eais.go.kr/main/main.do), [**통계지리정보서비스**](https://sgis.kostat.go.kr/view/index)
+   - 농업손실을 추정하기 위한 기본 지도는 농림축산식품부의 팜맵을 이용하고 있다.
+       - 팜맵에 대한 설명 브로셔 :  [**LINK**](https://drive.google.com/file/d/16LTVEU-h_WRrEKu7L28wjO1MqEAd73Fn/view?usp=sharing)
+       - 팜맵 관리기관 : [**농림수산식픔교육문화정보원**](https://www.epis.or.kr/)
+       - 팜맵 지도조회 : [**농식품 팜맵 서비스**](https://agis.epis.or.kr/ASD/main/intro.do)
+       - 팜맵 다운로드 : [**공공데이터포털 팜맵정보**](https://www.data.go.kr/data/15062415/fileData.do)
+
+ 
 ![](https://github.com/floodmodel/K-CDMS/blob/main/image/K-FRM_figure8_2.PNG)
 
 ## K-FRM 매개변수(Parameter)
