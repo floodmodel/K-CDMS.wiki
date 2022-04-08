@@ -52,10 +52,10 @@ K-CDMS에서 인벤토리 Data 다운로드를 위해 제공하는 방법은 아
    - 첫번째 방법은 사용자 SHP 업로드 - GUI 화면에서 다운로드 A 방식이다. 
       - 사용자가 선택한 파일(아래 그림의 붉은색)의 Extent 영역에 걸치는 인벤토리 객체를 다운로드 하는 방식이다.
       - [참고] 인벤토리 DB의 객체는 건축물의 경우 point, 차량/인구는 센서스블럭 단위의 polygon 공간 객체 등으로 저장되어 있다.  
-        ![](https://github.com/floodmodel/K-CDMS/blob/main/image/영역지정_다운로드A.png)
+        ![](https://github.com/floodmodel/K-CDMS/blob/main/image/영역지정_다운로드A.PNG)
    - 두번째 방법은 사용자 SHP 업로드 - GUI 화면에서 다운로드 B 방식이다.
       - 사용자가 선택한 파일의 Extent 영역에 걸치는 시군구 지역 전체를 다운로드 하는 방식이다.
-        ![](https://github.com/floodmodel/K-CDMS/blob/main/image/영역지정_다운로드B.png) 
+        ![](https://github.com/floodmodel/K-CDMS/blob/main/image/영역지정_다운로드B.PNG) 
    - 세번째 방법은 영역지정 및 다운로드 방식이다. 
       - 영역지정 버튼을 클릭 후, 지도에 영역을 그려 해당 영역에 걸치는 인벤토리 객체를 다운로드 하는 방식이다. 
       - 해당 방식은 20km x 20km 이내의 영역만 다운로드 받을 수 있다.
